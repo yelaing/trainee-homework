@@ -1,0 +1,22 @@
+# 忽略 Python 运行产物
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# SQLite 数据文件不提交（数据是运行时产物，仓库里不该有）
+*.db
+*.db-journal
+*.sqlite3
+
+# 编辑器与系统垃圾文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 任何形式的密钥、密码、环境变量都不进公开仓库
+.env
+*.pem
+*.key
